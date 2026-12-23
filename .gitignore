@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+bot-state.json
+bot-state.tmp
+.env
+*credentials*.json
